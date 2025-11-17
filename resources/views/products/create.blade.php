@@ -22,7 +22,7 @@
         <label>Stock</label>
         <input type="number" name="stock" class="form-control">
 
-        <label>Image (Base64 via localStorage)</label>
+        <label>Image</label>
         <input type="file" id="imgInp" class="form-control">
 
         <input type="hidden" name="image" id="imageData">

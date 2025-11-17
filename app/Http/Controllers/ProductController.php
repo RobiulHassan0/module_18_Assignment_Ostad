@@ -41,7 +41,7 @@ class ProductController extends Controller
             'updated_at' => now(),
         ]);
 
-        return redirect('/products')->with('success', 'Product created successfully!');
+        return redirect()->route('products.index')->with('success', 'Product created successfully!');
     }
 
     // 4. Show single product
